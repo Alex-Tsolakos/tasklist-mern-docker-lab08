@@ -70,6 +70,7 @@ app.post("/api/updateTodoList/:id", (req, res) => {
 		.catch((err) => res.json(err)); 
 }); 
 
+
 // Delete task from the database 
 app.delete("/api/deleteTodoList/:id", (req, res) => { 
 	const id = req.params.id; 
